@@ -50,3 +50,5 @@ Ensure you have [Node.js](https://nodejs.org/) (v18 or higher) installed on your
    ```bash
    git clone [https://github.com/ziadkarem00/QuickQR.git](https://github.com/ziadkarem00/QuickQR.git)
    cd QuickQR
+
+   Use Now !!! : https://quick-qr-theta.vercel.app/
