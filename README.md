@@ -68,4 +68,4 @@ Built by **Ziad Karem**.
 
 ## Licensing
 
-This public source repository does not currently have an explicit project license. Third-party libraries remain subject to their own licenses.
+First-party source code is available under the [MIT License](LICENSE). Third-party dependencies, their bundled code in `dist/`, fonts, icons, logos, images and other visual assets, and any applicable copyright or attribution notices retain their respective terms. Third-party components and assets are not relicensed by this project license.
