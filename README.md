@@ -62,7 +62,7 @@ src/utils/downloadHelper.js  PNG/SVG/PDF export and clipboard
 
 ## Verified behavior
 
-Local production build, URL preview, Wi-Fi form, 1024 × 1024 PNG, SVG and PDF downloads passed browser checks. Clipboard availability depends on the browser and permissions. The controls include adaptive layouts, but the current header can overflow below roughly 440px, which is a known improvement area. Always scan-test printed or logo-customized codes with your intended reader rather than relying on error correction alone.
+Local production build, URL preview, Wi-Fi form, 1024 × 1024 PNG, SVG and PDF downloads passed browser checks. Clipboard availability depends on the browser and permissions. The current production build was checked at 360, 390, 430, and 1280 CSS pixels: the header and document fit the viewport, all header controls are visible with at least 44px touch targets, and Sample and Reset work at every tested width. Real PNG (1024 × 1024), SVG and PDF downloads also passed at 360px and 1280px. Rebuild from source before using the generated dist/ directory. Always scan-test printed or logo-customized codes with your intended reader rather than relying on error correction alone.
 
 Built by **Ziad Karem**.
 

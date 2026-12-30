@@ -5,7 +5,7 @@ export default function Navbar({ onReset, onSamplePreset }) {
   return (
     <header className="sticky top-0 z-30 bg-white/80 backdrop-blur-md border-b border-slate-200/80 shadow-xs">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16">
+        <div className="flex flex-col items-start gap-2 py-2 sm:h-16 sm:flex-row sm:items-center sm:justify-between sm:gap-4 sm:py-0">
           
           {/* Brand Logo & Name */}
           <div className="flex items-center space-x-3">
@@ -28,7 +28,7 @@ export default function Navbar({ onReset, onSamplePreset }) {
           </div>
 
           {/* Actions & Badges */}
-          <div className="flex items-center space-x-2 sm:space-x-3">
+          <div className="flex w-full items-center gap-2 sm:w-auto sm:gap-3">
             {/* Quick Demo Preset Button */}
             <button
               type="button"
@@ -47,9 +47,10 @@ export default function Navbar({ onReset, onSamplePreset }) {
               onClick={onReset}
               className="inline-flex items-center space-x-1.5 px-3 py-2 text-xs sm:text-sm font-medium text-slate-600 hover:text-slate-900 bg-slate-100 hover:bg-slate-200 rounded-lg transition-colors border border-slate-200 tap-target"
               title="Reset all inputs"
+              aria-label="Reset all inputs"
             >
               <RotateCcw className="w-4 h-4 text-slate-500" />
-              <span className="hidden sm:inline">Reset</span>
+              <span className="inline">Reset</span>
             </button>
 
             {/* GitHub Author Link */}
