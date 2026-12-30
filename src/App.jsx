@@ -201,7 +201,7 @@ export default function App() {
           </div>
 
           {/* Right Column: Sticky Preview & Downloads (5 cols on lg) */}
-          <div className="lg:col-span-5 lg:sticky lg:top-24 space-y-6" ref={previewRef}>
+          <div className="lg:col-span-5 lg:sticky lg:top-24 scroll-mt-32 sm:scroll-mt-20 space-y-6" ref={previewRef}>
             
             {/* Live QR Preview Card */}
             <section aria-labelledby="preview-heading" className="bg-white rounded-3xl p-5 sm:p-7 shadow-premium border border-indigo-100/60 ring-1 ring-slate-100">
