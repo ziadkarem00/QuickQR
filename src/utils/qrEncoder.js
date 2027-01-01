@@ -118,9 +118,9 @@ export function validateInput(type, data) {
     if (!data.url || !data.url.trim()) {
       errors.url = 'Please enter a website URL';
     } else {
-      const urlPattern = /^(https?:\/\/)?([a-zA-Z0-9-]+\.)+[a-zA-Z]{2,}(:\d+)?(\/.*)?$/i;
+      const urlPattern = /^(https?:\/\/)?([a-zA-Z0-9-]+\.)+[a-zA-Z]{2,}(:\d+)?([/?#]\S*)?$/i;
       // Also allow localhost, IP, etc.
-      const isLocalhost = /^(https?:\/\/)?(localhost|127\.0\.0\.1)(:\d+)?(\/.*)?$/i.test(data.url.trim());
+      const isLocalhost = /^(https?:\/\/)?(localhost|127\.0\.0\.1)(:\d+)?([/?#]\S*)?$/i.test(data.url.trim());
       if (!urlPattern.test(data.url.trim()) && !isLocalhost) {
         errors.url = 'Please enter a valid URL (e.g. example.com or https://...)';
       }

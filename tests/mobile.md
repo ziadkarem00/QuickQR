@@ -1,0 +1,3 @@
+Build the app from this checkout into a **scratch** directory, e.g. `node node_modules/vite/bin/vite.js build --outDir ../qr-scratch`. Use a test environment with playwright-core, Chromium, Python and opencv-python. Set TEST_BROWSER to the Chromium executable. From the repository root run `node tests/qr.cjs ../qr-scratch` then `python tests/qr.py ../qr-scratch`. The test writes qr0.png through qr2.png there.
+
+The production preview was exercised at 390 × 844 CSS pixels with touch emulation. All three 1024 × 1024 PNG downloads decoded to their exact root URL including query, fragment or both. The measured leading borders were 4.03, 4.03 and 4.01 modules (pixel rounding). The slider also accepted three. This tests Chromium emulation and OpenCV, not a physical camera.
