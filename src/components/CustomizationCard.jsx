@@ -146,7 +146,7 @@ export default function CustomizationCard({
         />
         <div className="flex justify-between text-[10px] text-slate-400 mt-1">
           <span>None (0)</span>
-          <span>Standard (2)</span>
+          <span>Default (4)</span>
           <span>Wide (6)</span>
         </div>
       </div>

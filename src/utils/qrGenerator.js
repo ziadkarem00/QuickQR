@@ -24,7 +24,7 @@ export async function renderQRToCanvas({
   canvas,
   text,
   size = 512,
-  margin = 2,
+  margin = 4,
   fgColor = '#0f172a',
   bgColor = '#ffffff',
   errorCorrectionLevel = 'M',
@@ -116,7 +116,7 @@ export async function renderQRToCanvas({
 export async function generateQRSvgString({
   text,
   size = 512,
-  margin = 2,
+  margin = 4,
   fgColor = '#0f172a',
   bgColor = '#ffffff',
   errorCorrectionLevel = 'M',

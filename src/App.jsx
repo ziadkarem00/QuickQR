@@ -75,7 +75,7 @@ export default function App() {
   const [fgColor, setFgColor] = useState('#0f172a');
   const [bgColor, setBgColor] = useState('#ffffff');
   const [size, setSize] = useState(512);
-  const [margin, setMargin] = useState(2);
+  const [margin, setMargin] = useState(4);
   const [errorCorrectionLevel, setErrorCorrectionLevel] = useState('M');
   const [logoUrl, setLogoUrl] = useState(null);
 
